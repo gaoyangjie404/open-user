@@ -1,0 +1,12 @@
+@import '../../../packages/design-tokens/src/tokens.css';
+
+page {
+  min-height: 100%;
+  background: #f5f8f7;
+  color: #172b3a;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+view, text, button, textarea { box-sizing: border-box; }
+button { margin: 0; font-family: inherit; }
+button::after { border: 0; }

@@ -1,0 +1,28 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "Origin 服务",
+        "navigationBarBackgroundColor": "#f7faf8",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#f5f8f7"
+      }
+    },
+    {
+      "path": "pages/chat/chat",
+      "style": {
+        "navigationBarTitleText": "在线客服",
+        "navigationBarBackgroundColor": "#f7faf8",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#f5f8f7"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "Origin 服务",
+    "navigationBarBackgroundColor": "#f7faf8",
+    "backgroundColor": "#f5f8f7"
+  }
+}

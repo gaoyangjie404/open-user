@@ -1,0 +1,20 @@
+{
+  "name": "Origin 用户服务门户",
+  "appid": "",
+  "description": "Origin 外部用户服务门户体验版",
+  "versionName": "0.1.0",
+  "versionCode": "10",
+  "transformPx": false,
+  "app-plus": {
+    "usingComponents": true,
+    "compilerVersion": 3
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": true
+    },
+    "usingComponents": true
+  },
+  "vueVersion": "3"
+}

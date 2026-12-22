@@ -1,0 +1,23 @@
+.origin-theme {
+  --origin-brand: #0f9f8f;
+  --origin-brand-strong: #087b70;
+  --origin-brand-soft: #e5f6f2;
+  --origin-ink: #172b3a;
+  --origin-muted: #64748b;
+  --origin-subtle: #8795a5;
+  --origin-page: #f5f8f7;
+  --origin-surface: #ffffff;
+  --origin-border: #e3ece9;
+  --origin-success: #18856f;
+  --origin-warning: #a66c21;
+  --origin-danger: #bb4c4c;
+  --origin-radius-card: 20px;
+  --origin-radius-control: 12px;
+  --origin-space-1: 4px;
+  --origin-space-2: 8px;
+  --origin-space-3: 12px;
+  --origin-space-4: 16px;
+  --origin-space-6: 24px;
+  --origin-space-8: 32px;
+  --origin-space-12: 48px;
+}
